@@ -323,7 +323,7 @@ export const arProjects: Project[] = [
       {
         url: gymGuideImag3,
         alt: "كمبيوتر محمول يعرض تحليلات وبيانات",
-        caption: "لوحة تحكم مخصصة للموفع باكمله",
+        caption: "لوحة تحكم مخصصة للموقع باكمله",
         treatment: "fullbleed",
       },
       {

@@ -32,7 +32,7 @@ export const dictionary: Record<"en" | "ar", Translations> = {
     },
     about: {
       badge: "About Me",
-      headingPrefix: "I build the app from a ",
+      headingPrefix: "I build apps from a ",
       headingIdea: "single idea",
       headingTo: " to ",
       headingProduction: "production",
@@ -152,7 +152,7 @@ export const dictionary: Record<"en" | "ar", Translations> = {
         { label: "Twitter", icon: Twitter, href: "https://x.com/yaman_hamed_" },
       ],
       infoBox:
-        "Based in the Damascus-Syria. Ready for full or part time job and freelance.",
+        "Based in Damascus-Syria. Ready for full or part time job and freelance.",
       footerText: "Yaman Hamed. Built with care.",
       backToTop: "Back to top",
     },

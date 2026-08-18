@@ -35,8 +35,8 @@ const t = {
     gamesTech: "DOM · Events · State",
     viewCaseStudy: "View case study",
     selectedWork: "Selected Work",
-    titlePart1: "Projects built end-to-end,",
-    titlePart2: " from database to pixel.",
+    titlePart1: "Projects built from",
+    titlePart2: " scratch",
     haveProject: "Have a project in mind?",
   },
   ar: {
